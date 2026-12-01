@@ -18,7 +18,7 @@ Publicado con GitHub Pages en https://jam07446-source.github.io/1091/ (rama `mai
 
 ## Reglas de Juan
 - El **orden de los clientes** tiene que quedar exactamente como el original y los días de visita no se cambian. Solo se puede cambiar la forma de mostrar.
-- La línea azul del día se dibuja **por calle** con OSRM (respeta manos y avenidas) siguiendo ese mismo orden; se guarda en el celular y se recalcula sola si se corrige un pin. Sin internet, se usa la línea original.
+- La línea azul del día se dibuja **por calle** con OSRM (respeta manos y avenidas) siguiendo ese mismo orden; al abrir el mapa se calculan solos los 6 días (quedan guardados en el celular) y se recalcula si se corrige un pin. Sin internet, se usa la línea original punteada.
 - Habla en castellano rioplatense; los botones y textos del mapa, en castellano.
 - Se usa en el celular (pantallas angostas): todo grande, claro y fácil de tocar.
 
