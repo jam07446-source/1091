@@ -26,4 +26,4 @@ Publicado con GitHub Pages en https://jam07446-source.github.io/1091/ (rama `mai
 Pestañas LUN–SAB · pines por color de cierre de carga (13:25 / 14:00 / 14:25 / 15:40) con cuenta regresiva ·
 ficha con semana Visita/Camión y "pedido llega el…" · marcas de visitado por día (se borran solas al otro día; botón ✓ para ver u empezar de cero) ·
 GPS con punto azul, "Más cerca tuyo" (Hoy / Todos los días), aviso de llegada y alerta de cierre ·
-corregir ubicación de un pin (se guarda en el celular; la línea rehace solo los 2 tramos de ese cliente por calle, con OSRM, y el resto queda igual) · contactos .vcf · km reales por calle (OSRM; el total por calle se ve en el panel) · resumen del día para WhatsApp.
+corregir ubicación de un pin (se guarda en el celular; la línea rehace solo los 2 tramos de ese cliente por calle, con OSRM, y el resto queda igual) · contactos .vcf · km reales por calle (OSRM; el total por calle se ve en el panel) · resumen del día para WhatsApp · buscador instantáneo (nombre que empieza con…, calle o código; todos los días; sin acentos).
