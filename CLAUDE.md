@@ -1,0 +1,28 @@
+# Mapa del Circuito 98001091 (La Serenísima · Zona Sur)
+
+Mapa web que usa Juan en el celular para hacer el recorrido de preventa.
+Publicado con GitHub Pages en https://jam07446-source.github.io/1091/ (rama `main`, carpeta raíz).
+
+## Cómo está armado
+- `index.html` es una página con clave: adentro lleva el mapa completo **cifrado** (AES-GCM, clave derivada con PBKDF2-SHA256).
+  El repositorio es público, así que **nunca subir el mapa sin cifrar** (tiene nombres, direcciones y teléfonos de clientes).
+- La clave la sabe Juan. No escribirla en ningún archivo del repositorio.
+- `herramientas/descifrar.py` saca el HTML original de `index.html` para editarlo.
+- `herramientas/cifrar.py` vuelve a armar `index.html` a partir del HTML editado.
+
+## Para hacer un cambio
+1. `python3 herramientas/descifrar.py index.html /tmp/mapa.html CLAVE` (pedirle la clave a Juan si hace falta).
+2. Editar `/tmp/mapa.html` (todo está en un solo archivo: datos en `const DATA=`, estilos y script).
+3. Probar en un navegador (Playwright) con pantalla de celular.
+4. `python3 herramientas/cifrar.py /tmp/mapa.html index.html CLAVE`, commit y push a `main`. En 1–2 minutos se ve en el link.
+
+## Reglas de Juan
+- El recorrido por las calles y el orden de los clientes tienen que quedar **exactamente como el original**; los días de visita no se cambian. Solo se puede cambiar la forma de mostrar.
+- Habla en castellano rioplatense; los botones y textos del mapa, en castellano.
+- Se usa en el celular (pantallas angostas): todo grande, claro y fácil de tocar.
+
+## Qué tiene hoy
+Pestañas LUN–SAB · pines por color de cierre de carga (13:25 / 14:00 / 14:25 / 15:40) con cuenta regresiva ·
+ficha con semana Visita/Camión y "pedido llega el…" · marcas de visitado por día (se borran solas al otro día; botón ✓ para ver u empezar de cero) ·
+GPS con punto azul, "Más cerca tuyo" (Hoy / Todos los días), aviso de llegada y alerta de cierre ·
+corregir ubicación de un pin (se guarda en el celular) · contactos .vcf · km reales por calle (OSRM) · resumen del día para WhatsApp.
