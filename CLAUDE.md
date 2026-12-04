@@ -28,6 +28,6 @@ En el mapa se calcula solo desde el cierre (`REPARTO` en el script).
 
 ## Qué tiene hoy
 Pestañas LUN–SAB · pines por color de cierre de carga (13:25 / 14:00 / 14:25 / 15:40) con cuenta regresiva ·
-ficha con semana Visita/Camión y "pedido llega el…" · marcas de visitado por día (se borran solas al otro día; botón ✓ para ver u empezar de cero) ·
+ficha con semana Pedidos/Camión (Juan pidió "Pedidos" en vez de "Visita") y "pedido llega el…" · marcas de visitado por día (se borran solas al otro día; botón ✓ para ver u empezar de cero) ·
 GPS con punto azul, "Más cerca tuyo" (Hoy / Todos los días), aviso de llegada y alerta de cierre ·
 corregir ubicación de un pin (se guarda en el celular; la línea rehace solo los 2 tramos de ese cliente por calle, con OSRM, y el resto queda igual) · contactos .vcf · km reales por calle (OSRM; el total por calle se ve en el panel) · resumen del día para WhatsApp · buscador instantáneo (nombre que empieza con…, calle, código o reparto; todos los días; sin acentos) · reparto en la ficha y la leyenda · informe de km de la semana (por calle, día por día, con comparación y envío por WhatsApp). En "Km reales por calle" cada tramo #N → #N+1 se toca y se dibuja en el mapa (naranja); abajo queda una barra fija con ◀ / ▶ para pasar de tramo sin volver a la lista. Juan NO quiere km medidos con GPS en el informe.
