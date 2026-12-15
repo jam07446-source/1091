@@ -37,5 +37,6 @@ Todos mis clientes (botón 📇 CLIENTES a la izquierda y en el panel): los 48 c
 - `cambios.json` (raíz del repo) guarda, **cifrado con la misma clave** (mismo formato que el mapa: s, i, c, n), lo que Juan cambia desde el celu o la compu: orden por día (`ord`, lista de N° de cliente por día 0=LUN…5=SAB), días del camión (`ent`), clientes nuevos (`nuevos`, mismas columnas que `DATA.cl` + cierre en la 13ª) y pines corregidos (`pos`).
 - El mapa lo lee y lo escribe con la API de GitHub. Para escribir, cada dispositivo usa un token fine-grained (solo repo 1091, Contents: Read and write) que Juan pega una vez (botón ☁️ en el panel); se guarda solo en ese navegador. Sin token, los cambios quedan en ese dispositivo hasta conectarlo.
 - Al cambiar un cliente de día o agregar uno, el mapa propone la parada con menos desvío (en línea recta) entre los clientes de ese día, y renumera el resto.
+- El mismo panel ("📅 Cambiar día u orden") sirve para cambiar el orden dentro de un día: se elige otra parada (la lista muestra los números reales) y el resto se corre solo.
 - Para ver qué cambió: `python3 herramientas/cambios.py cambios.json CLAVE`.
 - El cargador (`cifrar.py`) deja la clave en `sessionStorage` (c98_ses) para que el mapa pueda cifrar los cambios.
