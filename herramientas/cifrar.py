@@ -32,7 +32,7 @@ async function open_(pin){{
   const k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(pin),'PBKDF2',false,['deriveKey']);
   const k=await crypto.subtle.deriveKey({{name:'PBKDF2',salt:u(D.s),iterations:D.n,hash:'SHA-256'}},k0,{{name:'AES-GCM',length:256}},false,['decrypt']);
   const pt=await crypto.subtle.decrypt({{name:'AES-GCM',iv:u(D.i)}},k,u(D.c));
-  const html=new TextDecoder().decode(pt); document.open(); document.write(html); document.close(); }}
+  const html=new TextDecoder().decode(pt); try{{sessionStorage.setItem('c98_ses',pin)}}catch(e){{}} document.open(); document.write(html); document.close(); }}
 const err=document.getElementById('err'), btn=document.getElementById('go');
 let saved=null; try{{ saved=localStorage.getItem('c98_pin'); }}catch(e){{}}
 if(!window.crypto||!crypto.subtle) err.textContent='Abrilo desde el link https para poder usarlo.';
